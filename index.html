@@ -1,197 +1,213 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio de Evidencias | Ivan Robledo Diaz</title>
-    <style>
-        :root {
-            --primary: #2563eb;
-            --primary-hover: #1d4ed8;
-            --bg: #0f172a;
-            --card-bg: #1e293b;
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --border: #334155;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-        }
-
-        body {
-            background-color: var(--bg);
-            color: var(--text-main);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        header {
-            background: linear-gradient(135deg, #1e1b4b, #312e81, #1e293b);
-            padding: 2.5rem 1.5rem;
-            text-align: center;
-            border-bottom: 1px solid var(--border);
-        }
-
-        header h1 {
-            font-size: 2.2rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-            color: #ffffff;
-        }
-
-        header p {
-            color: var(--text-muted);
-            font-size: 1.1rem;
-        }
-
-        main {
-            max-width: 1000px;
-            width: 100%;
-            margin: 2rem auto;
-            padding: 0 1.5rem;
-            flex: 1;
-        }
-
-        .modules-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .module-card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 1.75rem;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
-            display: flex;
-            flex-direction: column;
-        }
-
-        .module-title {
-            font-size: 1.35rem;
-            color: #60a5fa;
-            margin-bottom: 1.25rem;
-            padding-bottom: 0.75rem;
-            border-bottom: 2px solid var(--primary);
-        }
-
-        .practices-list {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-        }
-
-        .practice-item a {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            background-color: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--border);
-            padding: 0.85rem 1rem;
-            border-radius: 8px;
-            color: var(--text-main);
-            text-decoration: none;
-            font-weight: 500;
-            transition: all 0.2s ease-in-out;
-        }
-
-        .practice-item a:hover {
-            background-color: var(--primary);
-            border-color: var(--primary-hover);
-            transform: translateY(-2px);
-            color: #ffffff;
-        }
-
-        .practice-item a::after {
-            content: "→";
-            font-weight: bold;
-            opacity: 0.6;
-            transition: transform 0.2s;
-        }
-
-        .practice-item a:hover::after {
-            opacity: 1;
-            transform: translateX(4px);
-        }
-
-        footer {
-            background-color: #090d16;
-            text-align: center;
-            padding: 1.5rem;
-            border-top: 1px solid var(--border);
-            margin-top: 3rem;
-        }
-
-        footer p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            font-weight: 500;
-        }
-
-        footer span {
-            color: #60a5fa;
-            font-weight: 600;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio Dev — JUSTIN IVAN ROBLEDO DIAZ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-
-    <header>
-        <h1>Portafolio de Evidencias</h1>
-        <p>Desarrollo e Implementación de Aplicaciones Web</p>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen antialiased">
+  <div class="max-w-5xl mx-auto px-5 py-8 sm:py-10">
+    <header class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 sm:p-7 mb-7 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <div class="flex items-center gap-2 mb-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span>
+          <span class="text-xs font-mono uppercase tracking-widest text-cyan-400">
+            Submódulo 1 • Desarrollo Web
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+          JUSTIN IVAN ROBLEDO DIAZ
+        </h1>
+        <p class="text-sm text-zinc-400 mt-1">
+          Repositorio de prácticas y ejercicios construidos con HTML5, CSS3 y JavaScript.
+        </p>
+      </div>
+      <div class="text-xs text-zinc-400 bg-zinc-950 border border-zinc-800 px-3.5 py-2 rounded-xl shrink-0">
+        Presiona <strong class="text-cyan-400">←</strong> en tu navegador para regresar aquí
+      </div>
     </header>
 
-    <main>
-        <div class="modules-grid">
-           
-            <!-- Módulo: Construye Aplicaciones Web -->
-            <section class="module-card">
-                <h2 class="module-title">Construye Aplicaciones Web</h2>
-                <ul class="practices-list">
-                    <li class="practice-item">
-                        <a href="practica1.html">Práctica 1</a>
-                    </li>
-                    <li class="practice-item">
-                        <a href="imagen.html">Imagen</a>
-                    </li>
-                    <li class="practice-item">
-                        <a href="practica2.html">Práctica 2</a>
-                    </li>
-                    <li class="practice-item">
-                        <a href="ejemplo3.html">Ejemplo 3</a>
-                    </li>
-                    <li class="practice-item">
-                        <a href="blabla4.html">Práctica 4 (Blabla4)</a>
-                    </li>
-                </ul>
-            </section>
+    <div class="mb-6">
+      <input
+        type="text"
+        id="buscador-justin"
+        onkeyup="filtrarJustin()"
+        placeholder="Buscar práctica (ej. act6, formularios, eventos)..."
+        class="w-full px-4 py-3 bg-zinc-900 border border-zinc-800 rounded-xl text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-cyan-500 transition"
+      />
+    </div>
 
-            <!-- Módulo: Implementa Aplicaciones Web -->
-            <section class="module-card">
-                <h2 class="module-title">Implementa Aplicaciones Web</h2>
-                <ul class="practices-list">
-                    <li class="practice-item">
-                        <a href="#link-practica1">Práctica 1 (Próximamente)</a>
-                    </li>
-                    <li class="practice-item">
-                        <a href="#link-practica2">Práctica 2 (Próximamente)</a>
-                    </li>
-                </ul>
-            </section>
-
+    <section id="lista-justin" class="space-y-3.5">
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">01</span>
+            <span class="font-mono text-xs text-zinc-500">act1/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 1: Esqueleto HTML y Enlace de Estilos</h2>
+          <p class="text-sm text-zinc-400">
+            Configuración inicial de etiquetas estructurales y conexión con hoja de estilos CSS externa.
+          </p>
         </div>
-    </main>
+        <a href="act1/index.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
 
-    <footer>
-        <p>Alumno: <span>Robledo Diaz Justin Ivan</span> | Grupo: <span>5CPM</span></p>
-    </footer>
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">03</span>
+            <span class="font-mono text-xs text-zinc-500">act 3/indexx.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 3: Bloques de Cabecera y Recursos</h2>
+          <p class="text-sm text-zinc-400">
+            Implementación de títulos jerárquicos, elementos gráficos y organización temática en el documento.
+          </p>
+        </div>
+        <a href="act%203/indexx.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
 
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">04</span>
+            <span class="font-mono text-xs text-zinc-500">act 4/bendiciones.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 4: Maquetado Textual y Apoyo Gráfico</h2>
+          <p class="text-sm text-zinc-400">
+            Combinación de párrafos formateados, imágenes ilustrativas y ajustes visuales de presentación.
+          </p>
+        </div>
+        <a href="act%204/bendiciones.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
+
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">05</span>
+            <span class="font-mono text-xs text-zinc-500">act 5/index1.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 5: Estructuración de Módulos HTML</h2>
+          <p class="text-sm text-zinc-400">
+            Segmentación de áreas de contenido y ordenamiento limpio de etiquetas dentro de la vista web.
+          </p>
+        </div>
+        <a href="act%205/index1.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
+
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">06</span>
+            <span class="font-mono text-xs text-zinc-500">act6/indexx6.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 6: Estilización Externa e Imágenes</h2>
+          <p class="text-sm text-zinc-400">
+            Uso de reglas CSS en archivo separado para diseñar la interfaz e integrar recursos fotográficos.
+          </p>
+        </div>
+        <a href="act6/indexx6.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
+
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">07</span>
+            <span class="font-mono text-xs text-zinc-500">act7/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 7: Retícula y Ajuste Responsivo</h2>
+          <p class="text-sm text-zinc-400">
+            Acomodo espacial de contenedores y adaptación de diseño utilizando propiedades modernas de CSS.
+          </p>
+        </div>
+        <a href="act7/index.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
+
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">08</span>
+            <span class="font-mono text-xs text-zinc-500">act8/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 8: Manipulación DOM y Validación</h2>
+          <p class="text-sm text-zinc-400">
+            Control dinámico de nodos HTML mediante scripts y verificación de datos ingresados en formularios.
+          </p>
+        </div>
+        <a href="act8/index.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
+
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">09</span>
+            <span class="font-mono text-xs text-zinc-500">act9/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 9: Gestión de Eventos e Interfaz</h2>
+          <p class="text-sm text-zinc-400">
+            Detección de interacciones del usuario y renderizado dinámico de información en pantalla.
+          </p>
+        </div>
+        <a href="act9/index.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
+
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">10</span>
+            <span class="font-mono text-xs text-zinc-500">act10/index.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Actividad 10: Integración Frontend Completa</h2>
+          <p class="text-sm text-zinc-400">
+            Aplicación práctica que articula estructura HTML5, diseño en CSS3 y programación en JavaScript.
+          </p>
+        </div>
+        <a href="act10/index.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
+
+      <article class="row-justin bg-zinc-900/90 border border-zinc-800 hover:border-cyan-500/50 rounded-2xl p-5 transition flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2.5">
+            <span class="font-mono text-xs font-bold text-cyan-400 bg-cyan-950 border border-cyan-800/60 px-2 py-0.5 rounded">FM</span>
+            <span class="font-mono text-xs text-zinc-500">formularios/formularios.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white">Formularios: Entradas y Procesamiento Web</h2>
+          <p class="text-sm text-zinc-400">
+            Elaboración de formularios con campos de texto, selectores y envío organizado de registros.
+          </p>
+        </div>
+        <a href="formularios/formularios.html" class="shrink-0 inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-zinc-950 text-xs font-bold transition">
+          Abrir archivo →
+        </a>
+      </article>
+    </section>
+  </div>
+
+  <script>
+    function filtrarJustin() {
+      const q = document.getElementById('buscador-justin').value.toLowerCase();
+      document.querySelectorAll('.row-justin').forEach(row => {
+        row.style.display = row.innerText.toLowerCase().includes(q) ? '' : 'none';
+      });
+    }
+  </script>
 </body>
 </html>
